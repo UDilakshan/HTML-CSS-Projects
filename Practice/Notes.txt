@@ -1,0 +1,15 @@
+Flex : Used to arrange the elements in one direction.
+-------------------------------------------------------
+01. Flex property will work only on parent class. Not the child class inside that parent class.
+02. It will arrange the children elements on the direction wise only. 
+03. There are directions (row and column). main is perpendicular to the cross. Default is row.
+04. Justify-Content property will arrange the children on the main axis.
+05. Align-items will arrange the children on the cross axis.
+
+
+Grid : Used to arrange the elements in two directions.
+--------------------------------------------------------
+01. Grid Line   : It is a line which can be horizontal or vertical. Used to seperate items in the grid.
+02. Grid Track  : It is a space between two adjacent grid lines.
+03. Grid Cell   : It is a space between four adjacent grid lines. It is the smallest unit in the grid.
+04. Grid Area   : It is a area which made up with more than one adjacent grid cells.
